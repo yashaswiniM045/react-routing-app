@@ -1,0 +1,23 @@
+nav {
+  display: flex;
+  justify-content: space-between;
+  background: #111;
+  color: white;
+  padding: 15px 30px;
+}
+
+ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+a:hover {
+  color: orange;
+}
